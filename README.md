@@ -1,1 +1,1 @@
-# solana-ai-sniper
+SOLANA AI SNIPER - My Solana trading bot project.
